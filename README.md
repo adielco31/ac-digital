@@ -24,3 +24,7 @@ Just open `index.html` in a browser, or run any static server:
 python3 -m http.server 8000
 # then visit http://localhost:8000
 ```
+
+## Homepage restore point
+
+The homepage before the web services section is preserved in commit `22a2da6bb75c79e27990897fcc5a509903ca54c5`.
