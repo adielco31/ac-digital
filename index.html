@@ -224,7 +224,37 @@ color:var(--ink);background:var(--paper);line-height:1.6;scroll-margin-top:80px;
 
 }
 </style>
-</head>
+<style>
+/* Reels and social service packages */
+#pricing{background:#fbfbfb;padding:90px 24px 100px;scroll-margin-top:82px;color:#0b0b0b;font-family:Heebo,Arial,sans-serif}
+#pricing [hidden]{display:none!important}.packages-wrap{max-width:1160px;margin:auto}
+.packages-intro{text-align:center}.package-eyebrow{color:#6b6b73;font-size:14px;letter-spacing:.02em;margin:0 0 24px}
+#pricing h2{font-size:clamp(36px,4.3vw,64px);line-height:1.12;letter-spacing:-.035em;font-weight:600;margin:0}
+#pricing h2 span{color:#0a84ff}.package-lead{font-size:18px;color:#55555e;line-height:1.7;margin:22px auto 0;max-width:620px}
+.package-tabs{display:flex;max-width:660px;margin:42px auto 0;gap:24px;border-bottom:1px solid #dcdce2}
+.package-tabs button{position:relative;flex:1;min-width:0;padding:17px 8px 20px;font-family:Heebo,Arial,sans-serif;color:#777780;border:0;background:transparent;cursor:pointer;transition:color .2s}.service-title{display:block;font:500 18px Inter,Arial,sans-serif;letter-spacing:.07em;line-height:1.5;white-space:nowrap}.service-subtitle{display:block;font-size:14px;font-weight:400;line-height:1.5;color:#777780;margin-top:6px}.package-tabs button::after{content:"";position:absolute;bottom:-1px;inset-inline:0;height:2px;background:transparent;transition:background .2s}.package-tabs button:hover{color:#0b0b0b}
+.package-tabs button[aria-selected=true]{color:#0b0b0b}.package-tabs button[aria-selected=true]::after{background:#0a84ff}.package-tabs button[aria-selected=true] .service-subtitle{color:#41414b}
+#pricing :focus-visible{outline:3px solid #0a84ff;outline-offset:5px}
+.panel-description{text-align:center;font-size:19px;font-weight:500;margin:28px 0 42px;line-height:1.6}.panel-description span{display:block;font-size:16px;color:#686872;font-weight:400;margin-top:5px}
+.package-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch}
+.package-card{position:relative;display:flex;flex-direction:column;background:#101012;border:1px solid #242428;border-radius:24px;padding:30px 27px;color:#fff;min-width:0}
+.package-card.recommended{background:linear-gradient(160deg,#132032,#101012 55%);border-color:#0a84ff;box-shadow:0 14px 40px #0a84ff0b}
+.package-badge{position:absolute;top:-15px;right:25px;border-radius:999px;background:#0a84ff;color:white;padding:4px 14px;font-size:14px}
+.package-code{display:inline-block;font:500 13px Inter,Arial,sans-serif;letter-spacing:.11em;color:#9bacc2}
+#pricing h3{font-size:25px;font-weight:600;letter-spacing:-.02em;line-height:1.4;margin:10px 0}
+.package-card header p{font-size:16px;line-height:1.65;color:#b5b5bf;margin:0;min-height:53px}
+.package-quantity{display:flex;align-items:center;gap:14px;padding:22px 0;margin:15px 0 20px;border-block:1px solid #ffffff18}
+.package-quantity strong{font:500 54px Inter,Arial,sans-serif;color:#fff;line-height:1}.package-quantity span{font-size:17px}.package-quantity small{display:block;font-size:14px;color:#92929d;margin-top:3px}
+.package-card ul{list-style:none;display:grid;gap:12px;margin:0 0 30px;padding:0;font-size:16px;line-height:1.6;color:#dedee5}
+.package-card li{position:relative;padding-right:24px}.package-card li:before{content:'✓';position:absolute;right:0;top:0;color:#69abff}
+.package-cta{margin-top:auto;display:flex;align-items:center;justify-content:center;padding:14px 12px;border:1px solid #ffffff38;border-radius:999px;font-size:16px;font-weight:500;text-decoration:none;color:white;transition:background .2s}
+.package-cta:hover{background:#ffffff15}.recommended .package-cta{background:#fff;color:#111;border-color:#fff}.recommended .package-cta:hover{background:#e7e7ef}
+.package-notes{margin:28px auto 0;max-width:920px;color:#666670;font-size:14px;line-height:1.85;text-align:center}.package-notes p{margin:0}.package-notes strong{color:#3a3a42;font-weight:500}
+.package-notes details{margin-top:15px;text-align:right;border-top:1px solid #e3e3e9;border-bottom:1px solid #e3e3e9;padding:13px 0}.package-notes summary{cursor:pointer;font-size:16px;color:#3a3a42}.package-notes details p{margin-top:12px}
+.packages-existing{text-align:center;font-size:16px;color:#666670;margin:32px 0 0}.packages-existing a{color:#0066d6;text-decoration:underline;text-underline-offset:4px}
+
+@media(max-width:800px){.package-grid{grid-template-columns:1fr;gap:32px;max-width:480px;margin:auto}.package-card{padding:28px}.package-card header p{min-height:0}.package-lead{font-size:17px}.package-tabs{gap:12px;margin-top:32px}.package-tabs button{padding:13px 0 17px}.service-title{font-size:clamp(12px,3.3vw,16px);letter-spacing:.035em}.service-subtitle{font-size:14px}#pricing{padding:65px 20px 70px}.panel-description{margin-bottom:35px}.package-notes{text-align:right}}
+</style></head>
 <body class="bg-paper-50 text-ink-900 antialiased selection:bg-accent/20">
 
 <!-- Persistent chrome -->
@@ -387,7 +417,7 @@ color:var(--ink);background:var(--paper);line-height:1.6;scroll-margin-top:80px;
         <div class="text-5xl sm:text-6xl font-semibold tracking-tightest text-white/15 num">05</div>
         <div>
           <h3 class="text-2xl sm:text-3xl font-semibold tracking-tight">פרסום ותפעול</h3>
-          <p class="mt-3 text-white/60 text-lg leading-relaxed">פרסום שוטף, מענה לתגובות, וניהול קמפיינים ממומנים במידת הצורך.</p>
+          <p class="mt-3 text-white/60 text-lg leading-relaxed">פרסום שוטף, מעקב אחר ביצועים וניהול קמפיינים ממומנים בהתאם למסלול.</p>
         </div>
       </li>
       <li class="reveal grid grid-cols-[auto,1fr] gap-8 items-start">
@@ -500,85 +530,60 @@ color:var(--ink);background:var(--paper);line-height:1.6;scroll-margin-top:80px;
 <!-- ============================================================= -->
 <!-- 08 · PACKAGES (no prices) -->
 <!-- ============================================================= -->
-<section id="pricing" class="relative bg-paper-50 py-32 sm:py-48">
-  <div class="mx-auto max-w-5xl px-6 text-center">
-    <div class="reveal chapter-mark justify-center text-paper-500">
-      <span class="hair"></span><span>06 — חבילות שירות</span>
+<section id="pricing" aria-labelledby="packages-heading">
+  <div class="packages-wrap">
+    <div class="packages-intro">
+      <p class="package-eyebrow">06 — חבילות שירות</p>
+      <h2 id="packages-heading">העסק שלך. התוכן שלך.<br><span>הדרך שמתאימה לך.</span></h2>
+      <p class="package-lead">מצילום ועריכת רילס ועד ניהול הסושיאל — בוחרים את הליווי שמתאים לעסק.</p>
     </div>
-    <h2 class="reveal mt-10 text-balance text-5xl sm:text-6xl md:text-7xl font-semibold tracking-tightest leading-[1.05]">
-      <span class="reveal-line">שלוש דרכים</span>
-      <span class="reveal-line accent-text">להתחיל לצמוח.</span>
-    </h2>
-    <p class="reveal mt-10 max-w-lg mx-auto text-lg text-paper-700 leading-relaxed">
-      כל עסק שונה. המחיר מותאם להיקף האמיתי — לא מחירון לפי גודל לוגו.
-    </p>
-  </div>
-
-  <div class="reveal mt-24 sm:mt-32 mx-auto max-w-6xl px-6">
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-5 text-white">
-
-      <!-- Starter -->
-      <div class="pkg" style="background: rgba(11,11,11,.96);">
-        <div>
-          <div class="text-[12px] text-white/50 tracking-wide">Starter</div>
-          <h3 class="mt-3 text-2xl font-semibold">נוכחות עקבית</h3>
-          <p class="mt-3 text-[14px] text-white/60 leading-relaxed">
-            לעסק שרוצה להתחיל להראות מקצועי — בלי להשקיע חצי משרה בתוכן.
-          </p>
-          <div class="my-7 rule-dark"></div>
-          <ul class="space-y-3 text-[14px] text-white/80">
-            <li class="flex gap-2"><span class="tick">✓</span> 5 פוסטים בשבוע · Instagram + Facebook</li>
-            <li class="flex gap-2"><span class="tick">✓</span> כתיבת קופי ועיצוב מלא</li>
-            <li class="flex gap-2"><span class="tick">✓</span> תזמון ופרסום אוטומטי</li>
-            <li class="flex gap-2"><span class="tick">✓</span> דוח חודשי בסיסי</li>
-          </ul>
-        </div>
-        <a href="#cta" class="btn btn-ghost-dark w-full" style="margin-top:auto;">קבלת הצעה מותאמת</a>
-      </div>
-
-      <!-- Growth -->
-      <div class="pkg relative" style="background: rgba(11,11,11,.96);">
-        <div class="absolute -top-3 right-6 text-[10px] px-2.5 py-1 rounded-full bg-accent text-white">הכי נבחרת</div>
-        <div>
-          <div class="text-[12px] text-white/50 tracking-wide">Growth</div>
-          <h3 class="mt-3 text-2xl font-semibold">צמיחה מלווה</h3>
-          <p class="mt-3 text-[14px] text-white/60 leading-relaxed">
-            החבילה של רוב הלקוחות שלנו — תוכן + קהילה + אסטרטגיה שוטפת.
-          </p>
-          <div class="my-7 rule-dark"></div>
-          <ul class="space-y-3 text-[14px] text-white/90">
-            <li class="flex gap-2"><span class="tick">✓</span> הכל בחבילת Starter</li>
-            <li class="flex gap-2"><span class="tick">✓</span> מענה לתגובות ציבוריות בפוסטים</li>
-            <li class="flex gap-2"><span class="tick">✓</span> העברת פניות עסקיות ישירות אליך</li>
-            <li class="flex gap-2"><span class="tick">✓</span> Reels/סטוריז מותאמים</li>
-            <li class="flex gap-2"><span class="tick">✓</span> ספרינט אסטרטגיה רבעוני</li>
-          </ul>
-        </div>
-        <a href="#cta" class="btn btn-ghost-dark w-full" style="margin-top:auto;">קבלת הצעה מותאמת</a>
-      </div>
-
-      <!-- Premium -->
-      <div class="pkg" style="background: rgba(11,11,11,.96);">
-        <div>
-          <div class="text-[12px] text-white/50 tracking-wide">Premium</div>
-          <h3 class="mt-3 text-2xl font-semibold">ליווי מלא</h3>
-          <p class="mt-3 text-[14px] text-white/60 leading-relaxed">
-            לעסקים שרוצים להוסיף קידום ממומן ואסטרטגיה שוטפת מעבר לתוכן.
-          </p>
-          <div class="my-7 rule-dark"></div>
-          <ul class="space-y-3 text-[14px] text-white/80">
-            <li class="flex gap-2"><span class="tick">✓</span> הכל בחבילת Growth</li>
-            <li class="flex gap-2"><span class="tick">✓</span> ניהול קמפיינים ממומנים ב־Meta</li>
-            <li class="flex gap-2"><span class="tick">✓</span> פגישת אסטרטגיה חודשית</li>
-          </ul>
-        </div>
-        <a href="#cta" class="btn btn-ghost-dark w-full" style="margin-top:auto;">קבלת הצעה מותאמת</a>
-      </div>
-
+    <div class="package-tabs" role="tablist" aria-label="סוג חבילת השירות">
+      <button type="button" role="tab" id="tab-reels" aria-controls="panel-reels" aria-selected="true"><span class="service-title" dir="ltr">REELS STUDIO</span><span class="service-subtitle">צילום ועריכה לעסק</span></button>
+      <button type="button" role="tab" id="tab-social" aria-controls="panel-social" aria-selected="false" tabindex="-1"><span class="service-title" dir="ltr">SOCIAL MANAGEMENT</span><span class="service-subtitle">תוכן וניהול חודשי</span></button>
     </div>
-    <p class="mt-10 text-center text-[13px] text-paper-500 max-w-xl mx-auto">
-      תקציב פרסום ממומן משולם ישירות ל־Meta / Google, בלי מרווח ובלי אחוזים חבויים.
-    </p>
+    <div id="panel-reels" role="tabpanel" aria-labelledby="tab-reels" tabindex="0">
+      <p class="panel-description">מפגש צילום אחד. תוכן שממשיך לעבוד.<span>אנחנו מתכננים, מצלמים ועורכים. אתם מקבלים סרטונים מוכנים לפרסום.</span></p>
+      <div class="package-grid"><article class="package-card ">
+      <header><span class="package-code" dir="ltr">REELS MINI</span><h3>העסק שלך בפריים</h3><p>שלושה סרטונים להצגת העסק, השירות או העבודה שלכם.</p></header>
+      <div class="package-quantity"><strong>3</strong><span>רילס ערוכים<small>עד 45 שניות לכל סרטון</small></span></div>
+      <ul><li>שיחת אפיון ותכנון 3 רעיונות</li><li>צילום בלוקיישן אחד עד שעתיים</li><li>הכוונה מול המצלמה לפי הצורך</li><li>עריכה, התאמת צבע, סאונד ומוזיקה</li><li>כתוביות בעברית בסרטוני דיבור וקאבר לכל רילס</li><li>סבב תיקונים מרוכז אחד</li></ul>
+      <a class="package-cta" href="#cta">קבלת הצעה מותאמת</a>
+    </article><article class="package-card recommended"><span class="package-badge">החבילה המומלצת</span>
+      <header><span class="package-code" dir="ltr">REELS BUSINESS</span><h3>יותר מהעסק שלך</h3><p>חמישה סרטונים ממפגש אחד, שמציגים יותר מהעשייה שלכם.</p></header>
+      <div class="package-quantity"><strong>5</strong><span>רילס ערוכים<small>עד 45 שניות לכל סרטון</small></span></div>
+      <ul><li>שיחת אפיון ותכנון 5 רעיונות</li><li>צילום בלוקיישן אחד עד 3 שעות</li><li>הכוונה מול המצלמה לפי הצורך</li><li>עריכה, התאמת צבע, סאונד ומוזיקה</li><li>כתוביות בעברית בסרטוני דיבור וקאבר לכל רילס</li><li>סבב תיקונים מרוכז אחד</li></ul>
+      <a class="package-cta" href="#cta">קבלת הצעה מותאמת</a>
+    </article><article class="package-card ">
+      <header><span class="package-code" dir="ltr">REELS PRO</span><h3>בנק תוכן לעסק</h3><p>שמונה סרטונים מגוונים לתכנון הפרסום קדימה.</p></header>
+      <div class="package-quantity"><strong>8</strong><span>רילס ערוכים<small>עד 45 שניות לכל סרטון</small></span></div>
+      <ul><li>שיחת אפיון ותכנון 8 רעיונות</li><li>צילום בלוקיישן אחד עד 4 שעות</li><li>הכוונה מול המצלמה לפי הצורך</li><li>עריכה, התאמת צבע, סאונד ומוזיקה</li><li>כתוביות בעברית בסרטוני דיבור וקאבר לכל רילס</li><li>שני סבבי תיקונים מרוכזים</li></ul>
+      <a class="package-cta" href="#cta">קבלת הצעה מותאמת</a>
+    </article></div>
+      <div class="package-notes"><p><strong>בכל חבילה:</strong> סרטונים בפורמט אנכי, מוזיקה המותאמת לשימוש שסוכם, כתוביות בסרטוני דיבור ותמונת קאבר לכל רילס.</p>
+      <details><summary>זמני מסירה ופרטים נוספים</summary><p>גרסה ראשונה בתוך עד 10 ימי עסקים ממועד הצילום וקבלת החומרים הנדרשים. החבילות כוללות תכנון, צילום ועריכה ומסירת קבצים.</p></details></div>
+    </div>
+    <div id="panel-social" role="tabpanel" aria-labelledby="tab-social" tabindex="0" hidden>
+      <p class="panel-description">מהצילום ועד הפרסום. מדי חודש.<span>תוכן מקורי לעסק, עם תוכנית עבודה וניהול פייסבוק ואינסטגרם.</span></p>
+      <div class="package-grid"><article class="package-card ">
+      <header><span class="package-code" dir="ltr">STARTER</span><h3>נוכחות עקבית</h3><p>תוכן מקורי ופרסום קבוע, עם תוכנית עבודה מסודרת.</p></header>
+      <div class="package-quantity"><strong>3</strong><span>רילס ערוכים בחודש<small>עד 45 שניות לכל סרטון</small></span></div>
+      <ul><li>מפגש צילום חודשי עד שעתיים</li><li>4 פוסטים נוספים ו־8 פריטי סטורי בחודש</li><li>תוכנית תוכן, כתיבת טקסטים ועיצוב</li><li>אישור התוכן, תזמון והעלאה לפייסבוק ולאינסטגרם</li><li>דוח ביצועים חודשי קצר</li><li>סבב תיקונים מרוכז אחד לכל מקבץ</li></ul>
+      <a class="package-cta" href="#cta">קבלת הצעה מותאמת</a>
+    </article><article class="package-card recommended"><span class="package-badge">החבילה המומלצת</span>
+      <header><span class="package-code" dir="ltr">GROWTH</span><h3>תוכן וניהול שוטף</h3><p>מגוון תכנים שמציגים את העשייה, לצד תכנון ומדידה.</p></header>
+      <div class="package-quantity"><strong>5</strong><span>רילס ערוכים בחודש<small>עד 45 שניות לכל סרטון</small></span></div>
+      <ul><li>מפגש צילום חודשי עד 3 שעות</li><li>6 פוסטים נוספים ו־12 פריטי סטורי בחודש</li><li>תוכנית תוכן, כתיבת טקסטים ועיצוב</li><li>אישור התוכן, תזמון והעלאה לפייסבוק ולאינסטגרם</li><li>דוח ביצועים ושיחת תכנון חודשית עד 30 דקות</li><li>סבב תיקונים מרוכז אחד לכל מקבץ</li></ul>
+      <a class="package-cta" href="#cta">קבלת הצעה מותאמת</a>
+    </article><article class="package-card ">
+      <header><span class="package-code" dir="ltr">PREMIUM</span><h3>תוכן, סושיאל וקמפיין</h3><p>תוכן שוטף וניהול העמודים, בשילוב קמפיין ממומן במטא.</p></header>
+      <div class="package-quantity"><strong>8</strong><span>רילס ערוכים בחודש<small>עד 45 שניות לכל סרטון</small></span></div>
+      <ul><li>מפגש צילום חודשי עד 4 שעות</li><li>8 פוסטים נוספים ו־14 פריטי סטורי בחודש</li><li>תוכנית תוכן, כתיבת טקסטים ועיצוב</li><li>אישור התוכן, תזמון והעלאה לפייסבוק ולאינסטגרם</li><li>הקמה וניהול של קמפיין פעיל אחד במטא</li><li>דוח ביצועים ושיחת אסטרטגיה עד 45 דקות בחודש</li><li>שני סבבי תיקונים מרוכזים לכל מקבץ</li></ul>
+      <a class="package-cta" href="#cta">קבלת הצעה מותאמת</a>
+    </article></div>
+      <div class="package-notes"><p><strong>הצילום והעריכה כבר כלולים.</strong> בכל מסלול: רילס עד 45 שניות עם עריכה, צבע, סאונד, מוזיקה, כתוביות בסרטוני דיבור וקאבר.</p>
+      <details><summary>איך נספר התוכן ומה כולל הניהול?</summary><p>הכמויות מתייחסות לתכנים ייחודיים. תוכן שמפורסם גם בפייסבוק וגם באינסטגרם נספר פעם אחת. הפוסטים נוספים לרילס ויכולים להיות תמונה, גרפיקה או קרוסלה של עד 5 שקופיות. פריט סטורי הוא שקופית או סרטון קצר אחד מתוך חומרי הצילום או חומרים שתעבירו. התוכן נשלח לאישור לפני הפרסום.</p><p>המסלולים מתמקדים ביצירת תוכן ובפרסומו ואינם כוללים מענה לתגובות, הודעות פרטיות או שירות לקוחות. במסלול Premium: קמפיין פעיל אחד למטרה מוסכמת מתוך התכנים הכלולים. תקציב המדיה משולם בנפרד ישירות למטא, והיקפו נקבע בהצעה.</p></details></div>
+    </div>
+    <p class="packages-existing">כבר יש לכם תמונות וסרטונים? <a href="#cta">אפשר להתאים ניהול סושיאל לחומרים קיימים.</a></p>
   </div>
 </section>
 
@@ -606,16 +611,16 @@ color:var(--ink);background:var(--paper);line-height:1.6;scroll-margin-top:80px;
 <div class="cards">
 <article class="card"><span class="type">לקמפיין או לשירות אחד</span><h3>דף נחיתה</h3><p class="desc">עמוד ממוקד שמקל על הלקוחות להשאיר פרטים.</p>
 <ul class="features"><li>עמוד אחד, עד 5 מקטעים</li><li>טופס פנייה וכפתור וואטסאפ</li><li>עריכת תוכן קיים וסבב תיקונים אחד</li><li>התאמה לנייד</li></ul>
-<a class="button outline" href="https://wa.me/972506901616?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%94%D7%A6%D7%A2%D7%AA%20%D7%9E%D7%97%D7%99%D7%A8%20%D7%A2%D7%91%D7%95%D7%A8%20%D7%93%D7%A3%20%D7%A0%D7%97%D7%99%D7%AA%D7%94.">קבלת הצעה לדף נחיתה</a></article>
+<a class="button outline" href="https://wa.me/972506901616?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%94%D7%A6%D7%A2%D7%AA%20%D7%9E%D7%97%D7%99%D7%A8%20%D7%A2%D7%91%D7%95%D7%A8%20%D7%93%D7%A3%20%D7%A0%D7%97%D7%99%D7%AA%D7%94.">קבלת הצעה מותאמת</a></article>
 <article class="card featured"><span class="type">לעסקים נותני שירות</span><h3>אתר תדמית</h3><p class="desc">אתר שמציג את העסק, השירותים והעבודות שלכם.</p>
 <ul class="features"><li>עד 6 עמודים, עם אפשרות להרחבה</li><li>עיצוב לפי המותג ותשתית SEO בסיסית</li><li>הדרכה ושני סבבי תיקונים</li><li>התאמה לנייד</li></ul>
-<a class="button black" href="https://wa.me/972506901616?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%94%D7%A6%D7%A2%D7%AA%20%D7%9E%D7%97%D7%99%D7%A8%20%D7%A2%D7%91%D7%95%D7%A8%20%D7%90%D7%AA%D7%A8%20%D7%AA%D7%93%D7%9E%D7%99%D7%AA.">קבלת הצעה לאתר תדמית</a></article>
+<a class="button black" href="https://wa.me/972506901616?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%94%D7%A6%D7%A2%D7%AA%20%D7%9E%D7%97%D7%99%D7%A8%20%D7%A2%D7%91%D7%95%D7%A8%20%D7%90%D7%AA%D7%A8%20%D7%AA%D7%93%D7%9E%D7%99%D7%AA.">קבלת הצעה מותאמת</a></article>
 <article class="card"><span class="type">למכירה ותשלום באתר</span><h3>חנות אונליין</h3><p class="desc">חנות עם עגלת קניות, תשלום ואפשרויות מסירה.</p>
 <ul class="features"><li>הזנת עד 30 מוצרים</li><li>קטגוריות, עגלה וחיבור לספק סליקה אחד</li><li>משלוח בסיסי, איסוף עצמי והדרכה</li><li>התאמה לנייד</li></ul>
-<a class="button outline" href="https://wa.me/972506901616?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%94%D7%A6%D7%A2%D7%AA%20%D7%9E%D7%97%D7%99%D7%A8%20%D7%A2%D7%91%D7%95%D7%A8%20%D7%97%D7%A0%D7%95%D7%AA%20%D7%90%D7%95%D7%A0%D7%9C%D7%99%D7%99%D7%9F.">קבלת הצעה לחנות</a></article>
+<a class="button outline" href="https://wa.me/972506901616?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%94%D7%A6%D7%A2%D7%AA%20%D7%9E%D7%97%D7%99%D7%A8%20%D7%A2%D7%91%D7%95%D7%A8%20%D7%97%D7%A0%D7%95%D7%AA%20%D7%90%D7%95%D7%A0%D7%9C%D7%99%D7%99%D7%9F.">קבלת הצעה מותאמת</a></article>
 <article class="card"><span class="type">לספקים, ליבואנים ולחנויות</span><h3>קטלוג הזמנות בוואטסאפ</h3><p class="desc">בוחרים מוצרים וכמויות ושולחים הזמנה אחת מסודרת.</p>
 <ul class="features"><li>קטלוג לפי היקף המוצרים</li><li>תמונה, מק״ט, תיאור ויחידת הזמנה</li><li>אפשרות לצילום ולכתיבת תיאורים</li><li>התאמה לנייד</li></ul>
-<a class="button outline" href="https://wa.me/972506901616?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%94%D7%A6%D7%A2%D7%AA%20%D7%9E%D7%97%D7%99%D7%A8%20%D7%A2%D7%91%D7%95%D7%A8%20%D7%A7%D7%98%D7%9C%D7%95%D7%92%20%D7%94%D7%96%D7%9E%D7%A0%D7%95%D7%AA%20%D7%91%D7%95%D7%95%D7%90%D7%98%D7%A1%D7%90%D7%A4.">קבלת הצעה לקטלוג</a></article>
+<a class="button outline" href="https://wa.me/972506901616?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%94%D7%A6%D7%A2%D7%AA%20%D7%9E%D7%97%D7%99%D7%A8%20%D7%A2%D7%91%D7%95%D7%A8%20%D7%A7%D7%98%D7%9C%D7%95%D7%92%20%D7%94%D7%96%D7%9E%D7%A0%D7%95%D7%AA%20%D7%91%D7%95%D7%95%D7%90%D7%98%D7%A1%D7%90%D7%A4.">קבלת הצעה מותאמת</a></article>
 </div><div class="terms"><div><strong>כלול בכל חבילה</strong><p>תיקון תקלות הקשורות להקמה במשך 30 יום ממועד העלייה לאוויר.</p></div><div><strong>עלויות נוספות לפי הצורך</strong><p>דומיין, אחסון, רישיונות בתשלום ועמלות סליקה יפורטו בנפרד בהצעת המחיר.</p></div></div>
 </div></section>
 <section id="web-extras" class="section services"><div class="wrap">
@@ -889,5 +894,23 @@ summaryButton.addEventListener('click', () => {
 });
 renderOrder();
 </script>
-</body>
+<script>
+(() => {
+ const tabs = [...document.querySelectorAll('.package-tabs [role="tab"]')];
+ function activate(tab) {
+   tabs.forEach(t => {const active=t===tab;t.setAttribute('aria-selected',String(active));t.tabIndex=active?0:-1;document.getElementById(t.getAttribute('aria-controls')).hidden=!active;});
+ }
+ tabs.forEach((tab,i)=>{
+   tab.addEventListener('click',()=>activate(tab));
+   tab.addEventListener('keydown',e=>{
+     let next;
+     if(e.key==='ArrowLeft')next=tabs[(i+1)%tabs.length];
+     if(e.key==='ArrowRight')next=tabs[(i+tabs.length-1)%tabs.length];
+     if(e.key==='Home')next=tabs[0];
+     if(e.key==='End')next=tabs[tabs.length-1];
+     if(next){e.preventDefault();activate(next);next.focus();}
+   });
+ });
+})();
+</script></body>
 </html>
