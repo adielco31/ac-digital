@@ -28,3 +28,8 @@ python3 -m http.server 8000
 ## Homepage restore point
 
 The homepage before the web services section is preserved in commit `22a2da6bb75c79e27990897fcc5a509903ca54c5`.
+
+## Restore point before reels and social packages
+
+The production homepage verified on 2026-12-09, before the reels and social package update, is preserved in commit `d54c150b486a04016dc4cadef7ec0ce13b066f05`.
+This backup commit retains that exact `index.html`; revert to it to restore the prior homepage.
